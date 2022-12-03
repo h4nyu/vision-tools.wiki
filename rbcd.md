@@ -1,0 +1,1 @@
+https://blog.google/technology/ai/icad-partnership-breast-cancer-screening/
